@@ -4,109 +4,226 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="description" content="Chandan Sai's personal portfolio website">
+    <title>Chandan Sai | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
+    <!-- Header -->
     <header>
-        <h2>MyPortfolio</h2>
-        <nav>
+        <a href="#home" class="logo">DevShow.</a>
+
+        <button id="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav id="navbar">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+
+        <button id="theme-toggle">☀️ Light Mode</button>
     </header>
 
+    <!-- Home Section -->
     <section id="home" class="hero">
-        <h1>Hello, I'm Chandan Sai</h1>
-        <h2>Aspiring Software Developer</h2>
-        <p>Computer Science student passionate about technology
-        and building useful applications.</p>
-        <a href="#projects" class="btn">View My Work</a>
-    </section>
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am a Computer Science student interested in
-        programming, web development and problem solving.</p>
-    </section>
+            <h1>Hello, I'm <span>Chandan Sai</span></h1>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Python</span>
-            <span>Java</span>
-            <span>SQL</span>
+            <h2>I'm a <span id="typing"></span><span class="cursor">|</span></h2>
+
+            <p class="intro">
+                Computer Science student passionate about programming,
+                web development and solving real-world problems.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <a class="github-link"
+               href="https://github.com/palaparthichandansai"
+               target="_blank">
+                Visit My GitHub →
+            </a>
         </div>
     </section>
 
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
 
-<section id="projects">
-    <h2>My Projects</h2>
+        <div class="about-content">
+            <p>
+                I am a Computer Science Engineering student at the
+                Institute of Aeronautical Engineering. I enjoy learning
+                new technologies, developing applications and improving
+                my programming skills.
+            </p>
 
-    <div class="project">
-        <h3>Console Game Chatbot</h3>
-        <p>Java-based console application.</p>
-        <a href="https://github.com/palaparthichandansai/consolegamechatbot" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>PDF Compressor Backend</h3>
-        <p>Python-based PDF compression backend.</p>
-        <a href="https://github.com/palaparthichandansai/pdf_compressor_backend" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>Health Tracker Backend</h3>
-        <p>Python-based health tracking backend.</p>
-        <a href="https://github.com/palaparthichandansai/health_tracker_backend" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>ZENPDF</h3>
-        <p>PDF tools web application.</p>
-        <a href="https://github.com/palaparthichandansai/ZENPDF" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>QuiZen</h3>
-        <p>Interactive quiz application.</p>
-        <a href="https://github.com/palaparthichandansai/QuiZen" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>TaxSathi</h3>
-        <p>Tax-related web application.</p>
-        <a href="https://github.com/palaparthichandansai/TaxSathi" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>Hybrid Quantum-Classical Anomaly Detection</h3>
-        <p>Hybrid quantum-classical anomaly detection project.</p>
-        <a href="https://github.com/palaparthichandansai/Hybrid-quantum-classical-anomaly-detection" target="_blank">View Project</a>
-    </div>
-
-    <div class="project">
-        <h3>E-commerce Demo</h3>
-        <p>TypeScript-based e-commerce application.</p>
-        <a href="https://github.com/palaparthichandansai/ecommerce_demo" target="_blank">View Project</a>
-    </div>
-</section>
-
-
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: palaparthichandan@gmail.com</p>
-        <p>GitHub: github.com/palaparthichandansai</p>
+            <p>
+                I have worked on projects using Java, Python,
+                JavaScript and TypeScript. I am always interested
+                in exploring new technologies and gaining practical
+                development experience.
+            </p>
+        </div>
     </section>
 
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>TypeScript</span>
+            <span>MySQL</span>
+            <span>GitHub</span>
+            <span>React.js</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+                <span class="project-number">01</span>
+                <h3>Console Game Chatbot</h3>
+                <p>A Java-based console application.</p>
+                <span class="tech">Java</span>
+                <a href="https://github.com/palaparthichandansai/consolegamechatbot"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">02</span>
+                <h3>PDF Compressor Backend</h3>
+                <p>A Python-based backend for PDF compression.</p>
+                <span class="tech">Python</span>
+                <a href="https://github.com/palaparthichandansai/pdf_compressor_backend"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">03</span>
+                <h3>Health Tracker Backend</h3>
+                <p>A backend application for health tracking.</p>
+                <span class="tech">Python</span>
+                <a href="https://github.com/palaparthichandansai/health_tracker_backend"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">04</span>
+                <h3>ZENPDF</h3>
+                <p>A web application providing different PDF tools.</p>
+                <span class="tech">JavaScript</span>
+                <a href="https://github.com/palaparthichandansai/ZENPDF"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">05</span>
+                <h3>QuiZen</h3>
+                <p>An interactive quiz application.</p>
+                <span class="tech">TypeScript</span>
+                <a href="https://github.com/palaparthichandansai/QuiZen"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">06</span>
+                <h3>TaxSathi</h3>
+                <p>A tax-related web application.</p>
+                <span class="tech">TypeScript</span>
+                <a href="https://github.com/palaparthichandansai/TaxSathi"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">07</span>
+                <h3>Hybrid Quantum-Classical Anomaly Detection</h3>
+                <p>A project exploring anomaly detection using hybrid computing approaches.</p>
+                <span class="tech">Python</span>
+                <a href="https://github.com/palaparthichandansai/Hybrid-quantum-classical-anomaly-detection"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+            <div class="project">
+                <span class="project-number">08</span>
+                <h3>E-commerce Demo</h3>
+                <p>A TypeScript-based e-commerce demonstration project.</p>
+                <span class="tech">TypeScript</span>
+                <a href="https://github.com/palaparthichandansai/ecommerce_demo"
+                   target="_blank">View on GitHub →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p class="contact-intro">
+            Have a question or want to connect? Send me a message.
+        </p>
+
+        <form id="contact-form">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea id="message"
+                      placeholder="Write your message..."
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <p class="email">
+            GitHub:
+            <a href="https://github.com/palaparthichandansai"
+               target="_blank">
+                palaparthichandansai
+            </a>
+        </p>
+    </section>
+
+    <!-- Footer -->
     <footer>
         <p>© 2026 Chandan Sai. All Rights Reserved.</p>
+        <p>Designed and Developed using HTML, CSS & JavaScript.</p>
     </footer>
 
 </body>
